@@ -1,0 +1,10 @@
+name: ara5994
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Energy & Autonomy Curator — Organizer for firewood, stove and wood oven (ARA 5994, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5994:
+    main: src/main.cr
