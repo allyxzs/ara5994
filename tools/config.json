@@ -1,0 +1,33 @@
+{
+ "n": 5994,
+ "name": "Rural Energy & Autonomy Curator",
+ "function": "Organizer for firewood, stove and wood oven",
+ "palette": "#ffb703",
+ "layout": "rail",
+ "port": 59940,
+ "defaults": [
+  66.0,
+  16.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  49.5,
+  5.5,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (energy tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 14 L34 66 h22 L48 106 L88 50 H64 Z\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
